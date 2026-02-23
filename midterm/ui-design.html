@@ -1,0 +1,173 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Metamorphosis Lab — UI Screens</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="dot-grid">
+  <div class="vhs-overlay" aria-hidden="true"></div>
+  <div class="frame">
+    <div class="os-shell">
+      <div class="os-shell-title">UI SCREENS</div>
+      <div class="os-shell-controls" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+    <div class="os-scrollbar" aria-hidden="true">
+      <div class="os-arrow up"></div>
+      <div class="os-track"><div class="os-thumb"></div></div>
+      <div class="os-arrow down"></div>
+    </div>
+    <header class="top-bar">
+      <div class="brand">METAMORPHOSIS LAB</div>
+      <nav class="nav-links">
+        <a href="index.html">Proposal</a>
+        <a class="active" href="ui-design.html">UI Screens</a>
+        <a href="style-guide.html">Style Guide</a>
+      </nav>
+    </header>
+
+    <section class="panel">
+      <h2>Desktop UI Screens (4)</h2>
+      <p>
+        Each desktop screen is framed like a 1989 lab OS. Interactions emphasize sliders, callouts,
+        and a horizontal scroll that advances the experiment.
+      </p>
+      <div class="ui-grid">
+        <figure class="figure">
+          <img class="zoomable" src="images/ui-welcome.png" alt="Welcome screen with assistant" />
+          <figcaption>
+            Welcome screen. The assistant introduces the experiment. Clicking “Yes” triggers a soft
+            flicker transition and loads the tutorial panel.
+          </figcaption>
+        </figure>
+        <figure class="figure">
+          <img class="zoomable" src="images/ui-instructions.png" alt="Instruction screen with flow diagram" />
+          <figcaption>
+            Instruction screen. Users scroll horizontally through the diagram; each box highlights on
+            hover to reveal micro-notes about the experiment sequence.
+          </figcaption>
+        </figure>
+        <figure class="figure">
+          <img class="zoomable" src="images/ui-subject.png" alt="Subject profile with sliders" />
+          <figcaption>
+            Subject profile. Sliders adjust environmental variables. Hovering a question icon opens
+            a short explanation panel with a scientific reference.
+          </figcaption>
+        </figure>
+        <figure class="figure">
+          <img class="zoomable" src="images/ui-result.png" alt="Mutation result screen" />
+          <figcaption>
+            Mutation results. A callout annotation points to the altered anatomy. Clicking “Next
+            subject” advances to the next dossier with a loading screen in between.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Mobile UI Screen (1)</h2>
+      <p>
+        The mobile view compresses the lab interface into a vertical stack. The loading screen keeps
+        the aesthetic while ensuring legibility on smaller displays.
+      </p>
+      <div class="figure-grid">
+        <figure class="figure mobile-frame">
+          <img src="images/ui-loading.png" alt="Mutation loading screen" />
+          <figcaption>
+            Loading screen. Short text animation pulses while the app simulates data processing.
+            The transition hides layout shifts during horizontal scene changes.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Interaction Summary</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h4>Horizontal Flow</h4>
+          <p>Scenes move sideways to echo a lab timeline and keep the narrative linear.</p>
+        </div>
+        <div class="card">
+          <h4>Variable Inputs</h4>
+          <p>Sliders and input bars adjust environmental stress with immediate feedback.</p>
+        </div>
+        <div class="card">
+          <h4>Annotation System</h4>
+          <p>Callouts connect anatomy to outcomes; hover reveals explanatory notes.</p>
+        </div>
+        <div class="card">
+          <h4>Assistant Voice</h4>
+          <p>Short, ironic comments highlight the gap between mutation and adaptation.</p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Expanded UI screen">
+    <button class="lightbox-close" type="button">CLOSE</button>
+    <img id="lightbox-img" alt="" />
+  </div>
+
+  <script>
+    const zoomables = document.querySelectorAll(".ui-grid .zoomable");
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightbox-img");
+    const lightboxClose = document.querySelector(".lightbox-close");
+
+    const openLightbox = (img) => {
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt || "Expanded UI screen";
+      lightbox.classList.add("open");
+      lightbox.setAttribute("aria-hidden", "false");
+      document.body.classList.add("no-scroll");
+    };
+
+    const closeLightbox = () => {
+      lightbox.classList.remove("open");
+      lightbox.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("no-scroll");
+      lightboxImg.src = "";
+      lightboxImg.alt = "";
+    };
+
+    zoomables.forEach((img) => {
+      img.addEventListener("click", () => openLightbox(img));
+      img.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          openLightbox(img);
+        }
+      });
+      img.setAttribute("tabindex", "0");
+      img.setAttribute("role", "button");
+      img.setAttribute("aria-label", "Expand UI screen");
+    });
+
+    lightboxClose.addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", (event) => {
+      if (event.target === lightbox) {
+        closeLightbox();
+      }
+    });
+
+    window.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && lightbox.classList.contains("open")) {
+        closeLightbox();
+      }
+    });
+  </script>
+</body>
+</html>
+
+
+

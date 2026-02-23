@@ -1,0 +1,7 @@
+﻿Metamorphosis is a 1989 biotech lab software that should not exist. It follows “Evolution Under Stress”: the mutation, radiation, and environmental stress. The main concept is a platform in which users choose the gravity of the environmental stressors towards the presented subjects. The Interaction: Users control variables such as radiation level, Industrial waste, and Temperature rise. Instead of “cool mutations,” changes become dysfunctional: Extra limbs that slow movement, Eyes that blur vision, and organs failing under stress. The Twist: The UI initially celebrates mutation… then reveals how mutation ≠ adaptation.The Intervention angle: Challenges sci-fi romanticism of mutation and reframes it as biological trauma.
+
+
+* Minigame with a story exploring an old-style site that invites the user to change variables to subjects, which creates even worse results. The user will have a funny assistant that will guide the user into making worse decisions. 
+* Horizontal scrolling to create the moving page's feelings.
+* The assistant will have funny comments on each variable. Ex: “wow now ur deer has 3 legs, that means it can go 3 times faster!”
+* 3 subjects (a deer, a dog, a human) in this order

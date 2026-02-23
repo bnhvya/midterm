@@ -1,0 +1,138 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Metamorphosis Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="dot-grid">
+  <div class="vhs-overlay" aria-hidden="true"></div>
+  <div class="frame">
+    <div class="os-shell">
+      <div class="os-shell-title">PROJECT PROPOSAL</div>
+      <div class="os-shell-controls" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+    <div class="os-scrollbar" aria-hidden="true">
+      <div class="os-arrow up"></div>
+      <div class="os-track"><div class="os-thumb"></div></div>
+      <div class="os-arrow down"></div>
+    </div>
+    <header class="top-bar">
+      <div class="brand">METAMORPHOSIS LAB</div>
+      <nav class="nav-links">
+        <a class="active" href="index.html">Proposal</a>
+        <a href="ui-design.html">UI Screens</a>
+        <a href="style-guide.html">Style Guide</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-panel">
+        <div class="tag">DART 449 PROJECT PROPOSAL</div>
+        <h1>Metamorphosis: Evolution Under Stress</h1>
+        <p>
+          Metamorphosis is a fictional biotech lab interface from 1989 that should not exist. Metamorphosis is a fictional biotech lab interface from 1989 that should not exist. The experience starts where users are invited to tune environmental stressors to upgrade living subjects, but it quickly reveals how mutation is not the same as adaptation. This project uses retro UI language, data panels, and interactive variables to challenge the sci-fi romanticism of mutation and biological trauma created by humans’ influence. The interface is meant to appear educational and easy-to-understand. The proposed website is a narrative experience that looks like an old laboratory operating system framing environmental stress as an experiment. Users are guided by a humorous assistant that celebrates bad choices and treats mutation as a game. As users increase stressors, the story reveals the dysfunction of their changes, such as extra limbs, slow movement, failing organs, and collapsing survival rates. The final tone shifts from retro sci-fi spectacle to critique. The goal is to make users feel responsible for the consequences of their inputs. 
+        </p>
+      </div>
+      <aside class="hero-panel hero-aside">
+        <img src="images/Trail-cam.png" alt="Engraved deer head reference" />
+        <div class="note">Subject A-35: Cervidae, Mammalia. First in sequence.</div>
+        <div class="note">Core variables: radiation, industrial waste, temperature rise, habitat loss.</div>
+      </aside>
+    </section>
+
+    <section class="panel">
+      <h2>Project Summary</h2>
+      <p> The research topic asks: How do environmental stressors (pollution, radiation, climate change, and habitat fragmentation) affect organisms, and how can we expose the ethical stakes behind technological fantasies? 
+      </p>
+      <p> The project uses research on ecological decline and environmental toxicity. It draws from environmental history and climate science to demonstrate that adaptation is not guaranteed, and that stress often reduces biodiversity. The fictional lab interface becomes a pedagogical space in which users can see the delima inbetween abstract control and real-world biological outcomes.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>Content and Narrative Structure</h2>
+      <p>
+The story unfolds across three subjects in this fixed order: a deer, a dog, and a human. This order was chosen to provide the feeling of slowly coming closer and personal towards the user.  Each subject includes a medical dossier, habitat background, and baseline health indicators. The user then adjusts the sliders, in between one and five, for radiation, industrial waste, temperature rise, habitat fragmentation, and food scarcity. After confirming the interface will load then shows mutation in an illustrated panel and updated dossier and survivability percentages. While the assistant performs comic exaggeration, the annotations will clarify the consequences. While exposing a lot of scientific knowledge, the UI will provide space for explanation on terms that may be complicated. Always keep in mind that research is the key to this project. The exposure and biological damage will be provided within the factual grounding for these notes (National Research Council).
+
+      </p>
+      <p>
+        The experience is structured like a mini-game with a horizontal scroll to create a sense of
+        movement and time. It begins with a welcoming splash screen, transitions into a tutorial-like
+        instruction page, and then enters the experiment area where the subjects appear. After
+        each subject, a Mutation: Loading screen simulates processing and foregrounds uncertainty.
+        The final screen celebrates a success while the annotations contradict that framing,
+        revealing the harm.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>Interaction Design</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h4>Controls</h4>
+          <p>
+            Sliders or input bars let the user control each stress variable. Hover icons explain
+            the variable in plain language. Values are capped to prevent unrealistic extremes.
+          </p>
+        </div>
+        <div class="card">
+          <h4>Assistant</h4>
+          <p>
+            A playful assistant box delivers short comments that celebrate bad decisions. These
+            comments make the system feel complicit and reveal manipulation.
+          </p>
+        </div>
+        <div class="card">
+          <h4>Feedback</h4>
+          <p>
+            The interface updates survivability and anatomical callouts as users adjust variables.
+            Callouts act like research labels, citing causal links and consequences.
+          </p>
+        </div>
+        <div class="card">
+          <h4>Navigation</h4>
+          <p>
+            A horizontal scroll simulates the lab timeline. A persistent 'Proceed' button confirms
+            choices and advances to the next subject.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Research Plan</h2>
+      <p>
+        The proposal is grounded in environmental history and science communication. Rachel Carson's
+        documentation of chemical contamination in <em>Silent Spring</em> shows how hidden pollutants
+        accumulate and alter living systems. Elizabeth Kolbert's work on extinction and
+        biodiversity loss explains why adaptation is not guaranteed when stressors stack over time.
+        The IPCC synthesis report provides a contemporary overview of climate-driven
+        stress, including temperature rise and habitat disruption. To address radiation and
+        mutation specifically, the BEIR VII report summarizes evidence for biological risks associated
+        with low-level ionizing radiation. These sources inform theterminology and the limits of the interactive simulation.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>Works Cited</h2>
+      <p>Carson, Rachel. <em>Silent Spring</em>. Houghton Mifflin, 1962.</p>
+      <p>Intergovernmental Panel on Climate Change. <em>Climate Change 2023: Synthesis Report</em>. IPCC, 2023.</p>
+      <p>Kolbert, Elizabeth. <em>The Sixth Extinction: An Unnatural History</em>. Henry Holt, 2014.</p>
+      <p>National Research Council. <em>Health Risks from Exposure to Low Levels of Ionizing Radiation: BEIR VII Phase 2</em>. National Academies Press, 2006.</p>
+    </section>
+
+
+  </div>
+</body>
+</html>
+
+
+
